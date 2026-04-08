@@ -9,6 +9,7 @@ from images import book.jpeg
   display: block;
   width: 100%;
   z-index: -1;
+  /* position: absolute; */
   position: absolute;
 }
 
